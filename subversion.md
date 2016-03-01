@@ -2,6 +2,21 @@
 1. install
 ```
 sudo apt-get install subversion
+or 
+$ aptitude show subversion
+～省略
+Version: 1.6.17dfsg-3ubuntu3
+ 
+#インストールされているかどうかの事前チェック
+$ dpkg -l | grep subversion
+ 
+#インストールされていなければインストールします。
+$ sudo aptitude -y install subversion libapache2-svn
+ 
+#バージョンの確認
+$ svn --version
+svn, version 1.6.17 (r1128011)
+
 ```
 2. レポジトリ作成orどっかから持ってくる
 ```
